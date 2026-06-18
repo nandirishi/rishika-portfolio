@@ -1,65 +1,76 @@
-import Image from "next/image";
-
 export default function Home() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <main className="min-h-screen bg-slate-900 text-slate-100 p-6 md:p-24 font-sans selection:bg-teal-500 selection:text-slate-900">
+      
+      {/* HERO SECTION */}
+      <section className="max-w-3xl mx-auto py-12">
+        <div className="inline-block px-3 py-1 text-xs font-semibold tracking-wider text-teal-400 bg-teal-400/10 rounded-full mb-4">
+          Available for Tech Internships (Graduating 2028)
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
+        <h1 className="text-4xl md:text-6xl font-extrabold tracking-tight bg-gradient-to-r from-blue-400 via-teal-400 to-emerald-400 bg-clip-text text-transparent">
+          Rishika Nandi
+        </h1>
+        <p className="mt-2 text-md text-slate-400 font-mono">Bhubaneswar, Odisha | 24155416@kiit.ac.in</p>
+        
+        <p className="mt-6 text-xl text-slate-300 leading-relaxed">
+          Computer Science Engineering student specializing in <span className="text-teal-400 font-semibold underline decoration-teal-400/30">AI & ML</span> at KIIT. 
+          I build logical frameworks with Python and Java, design data visualizations, and explore intelligent cloud tools.
+        </p>
+
+        <div className="mt-8 flex flex-wrap gap-4">
+          <a href="https://www.linkedin.com/in/rishika-nandi-876386217" target="_blank" rel="noreferrer" className="bg-gradient-to-r from-blue-600 to-teal-600 hover:from-blue-500 hover:to-teal-500 text-white px-6 py-3 rounded-xl font-medium transition shadow-lg shadow-teal-900/20">
+            Connect on LinkedIn
           </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
+          <a href="#projects" className="border border-slate-700 hover:border-slate-500 hover:bg-slate-800/40 px-6 py-3 rounded-xl font-medium transition">
+            View My Work
           </a>
         </div>
-      </main>
-    </div>
+      </section>
+
+      <hr className="border-slate-800 max-w-3xl mx-auto my-6" />
+
+      {/* SKILLS & CREDENTIALS */}
+      <section className="max-w-3xl mx-auto py-6">
+        <h2 className="text-2xl font-bold tracking-tight text-slate-200 mb-6 flex items-center gap-2">
+          <span className="h-2 w-2 rounded-full bg-teal-400"></span> Technical Arsenal & Badges
+        </h2>
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div className="bg-slate-800/40 p-6 rounded-2xl border border-slate-800 backdrop-blur-sm">
+            <h3 className="text-teal-400 font-bold mb-3 text-sm tracking-wide uppercase">Core Toolkit</h3>
+            <div className="flex flex-wrap gap-2">
+              {['Python', 'Java', 'C', 'Data Structures', 'Algorithms', 'MATLAB', 'Logical Thinking'].map((skill) => (
+                <span key={skill} className="bg-slate-900 text-slate-300 px-3 py-1 rounded-md text-sm border border-slate-700/50">{skill}</span>
+              ))}
+            </div>
+          </div>
+          <div className="bg-slate-800/40 p-6 rounded-2xl border border-slate-800 backdrop-blur-sm">
+            <h3 className="text-purple-400 font-bold mb-3 text-sm tracking-wide uppercase">Verified Certifications</h3>
+            <ul className="space-y-2 text-sm text-slate-300">
+              <li className="flex items-start gap-2">⏱️ <span><strong>Gemini Certified University Student</strong> <span className="text-slate-500">(Google for Education)</span></span></li>
+              <li className="flex items-start gap-2">📊 <span><strong>Data Visualisation Insight Expert</strong> <span className="text-slate-500">(Tata / Forage)</span></span></li>
+              <li className="flex items-start gap-2">🤖 <span><strong>Google NotebookLM Specialization</strong></span></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      {/* PROJECTS SECTION */}
+      <section id="projects" className="max-w-3xl mx-auto py-12">
+        <h2 className="text-2xl font-bold tracking-tight text-slate-200 mb-6 flex items-center gap-2">
+          <span className="h-2 w-2 rounded-full bg-blue-400"></span> Academic & Project Work
+        </h2>
+        <div className="space-y-4">
+          <div className="p-6 bg-slate-800/20 rounded-2xl border border-slate-800 hover:border-slate-700 transition">
+            <h3 className="text-lg font-semibold text-slate-100">Python Foundations & Algorithm Logic</h3>
+            <p className="mt-2 text-sm text-slate-400">Designed and structured small-scale automated scripts to master underlying logical systems essential for machine learning pipelines.</p>
+          </div>
+          <div className="p-6 bg-slate-800/20 rounded-2xl border border-slate-800 hover:border-slate-700 transition">
+            <h3 className="text-lg font-semibold text-slate-100">Computational Data Simulations</h3>
+            <p className="mt-2 text-sm text-slate-400">Leveraged MATLAB to execute engineering-grade matrix simulations, translating complex numeric mathematical algorithms into visualized trends.</p>
+          </div>
+        </div>
+      </section>
+
+    </main>
   );
 }
